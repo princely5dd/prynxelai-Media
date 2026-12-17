@@ -39,10 +39,19 @@
   .cta h2{font-size:clamp(24px,5vw,32px);margin-bottom:10px}
   .cta p{color:var(--muted);margin:0 0 18px}
   .btn{display:inline-block;background:var(--violet);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px}
+  .signup{margin:28px 0 4px;background:linear-gradient(160deg,#1A1438,#14142A);border:1px solid #3B2F7A;border-radius:24px;padding:26px 22px}
+  .signup h2{font-size:clamp(22px,5.4vw,28px);margin:8px 0 8px}
+  .signup p{margin:0 0 16px;color:var(--muted);font-size:16px}
+  .signup form{display:flex;gap:10px;margin:0 0 12px}
+  .signup input{flex:1;min-width:0;background:var(--bg);border:1px solid #4A3F8F;border-radius:999px;color:var(--text);font:inherit;font-size:16px;padding:14px 18px}
+  .signup input::placeholder{color:var(--slate)}
+  .signup input:focus-visible,.signup button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+  .signup button{flex:none;background:var(--lime);color:#0B0B14;border:0;border-radius:999px;font:inherit;font-weight:600;padding:14px 22px;cursor:pointer}
+  .signup .small{font-size:13px;color:var(--slate);margin:0}
   footer{border-top:1px solid #22223A;padding:22px 0 40px;font-size:14px;color:var(--slate);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
   footer a{color:var(--muted);text-decoration:none}
   footer a:hover{color:var(--cyan)}
-  @media (max-width:480px){.tool{flex-direction:column;gap:8px}}
+  @media (max-width:480px){.tool{flex-direction:column;gap:8px}.signup form{flex-direction:column}.signup input{flex:none;width:100%}}
 </style>
 </head>
 <body>
@@ -58,6 +67,18 @@
     <p class="lead">These are the AI tools I use and recommend for making content, saving time and earning online. They're picked for creators and small businesses anywhere in the world, from Lagos to Accra to Nairobi to London. Most have a free plan, so you can start without paying. Plans and prices change, so check each tool's pricing page before you buy.</p>
     <p class="note">Some links on this page are affiliate links. If you sign up for a paid plan through them, Prynxel AI may earn a commission at no extra cost to you.</p>
   </header>
+
+  <div class="signup" id="signup">
+    <div class="eyebrow">Free by email</div>
+    <h2>Get the next tools I test</h2>
+    <p>Leave your email and I'll send you new AI tools as I add them, with what the free plan really gives you.</p>
+    <!-- SIGNUP-FORM: swap for the live Systeme.io form before publishing -->
+    <form>
+      <input type="email" name="email" required autocomplete="email" placeholder="Your email address" aria-label="Your email address">
+      <button type="submit">Send me new tools</button>
+    </form>
+    <p class="small">From Prynxel AI. Some emails may include affiliate links. Unsubscribe any time.</p>
+  </div>
 
   <section>
     <h2>Create content: writing, voice, slides and design</h2>
