@@ -39,19 +39,18 @@
   .cta h2{font-size:clamp(24px,5vw,32px);margin-bottom:10px}
   .cta p{color:var(--muted);margin:0 0 18px}
   .btn{display:inline-block;background:var(--violet);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px}
-  .signup{margin:28px 0 4px;background:linear-gradient(160deg,#1A1438,#14142A);border:1px solid #3B2F7A;border-radius:24px;padding:26px 22px}
+  .signup{margin:28px 0 4px;background:#1A1438;border:1px solid #3B2F7A;border-radius:24px;padding:26px 22px}
   .signup h2{font-size:clamp(22px,5.4vw,28px);margin:8px 0 8px}
   .signup p{margin:0 0 16px;color:var(--muted);font-size:16px}
-  .signup form{display:flex;gap:10px;margin:0 0 12px}
-  .signup input{flex:1;min-width:0;background:var(--bg);border:1px solid #4A3F8F;border-radius:999px;color:var(--text);font:inherit;font-size:16px;padding:14px 18px}
-  .signup input::placeholder{color:var(--slate)}
-  .signup input:focus-visible,.signup button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
-  .signup button{flex:none;background:var(--lime);color:#0B0B14;border:0;border-radius:999px;font:inherit;font-weight:600;padding:14px 22px;cursor:pointer}
-  .signup .small{font-size:13px;color:var(--slate);margin:0}
+  .signup .slot{min-height:190px}
+  .signup .slot a{color:var(--lime)}
+  .signup .done{display:none}
+  .signup.joined .done{display:block}
+  .signup.joined .ask{display:none}
   footer{border-top:1px solid #22223A;padding:22px 0 40px;font-size:14px;color:var(--slate);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
   footer a{color:var(--muted);text-decoration:none}
   footer a:hover{color:var(--cyan)}
-  @media (max-width:480px){.tool{flex-direction:column;gap:8px}.signup form{flex-direction:column}.signup input{flex:none;width:100%}}
+  @media (max-width:480px){.tool{flex-direction:column;gap:8px}}
 </style>
 </head>
 <body>
@@ -69,16 +68,30 @@
   </header>
 
   <div class="signup" id="signup">
-    <div class="eyebrow">Free by email</div>
-    <h2>Get the next tools I test</h2>
-    <p>Leave your email and I'll send you new AI tools as I add them, with what the free plan really gives you.</p>
-    <!-- SIGNUP-FORM: swap for the live Systeme.io form before publishing -->
-    <form>
-      <input type="email" name="email" required autocomplete="email" placeholder="Your email address" aria-label="Your email address">
-      <button type="submit">Send me new tools</button>
-    </form>
-    <p class="small">From Prynxel AI. Some emails may include affiliate links. Unsubscribe any time.</p>
+    <div class="ask">
+      <div class="eyebrow">Free by email</div>
+      <h2>Get the next tools I test</h2>
+      <p>Leave your email and I'll send you new AI tools as I add them, with what the free plan really gives you.</p>
+      <div class="slot">
+        <script id="form-script-tag-26565128" src="https://princely148.systeme.io/public/remote/page/47852763a0345e208d48eefffd9f88a68ec4a8be.js"></script>
+        <noscript><a href="https://princely148.systeme.io/public/47852763a0345e208d48eefffd9f88a68ec4a8be/show">Open the signup form</a></noscript>
+      </div>
+    </div>
+    <div class="done" role="status">
+      <div class="eyebrow">You're in</div>
+      <h2>Thanks for joining</h2>
+      <p>I'll email you when I add new tools. Until then, the full list is below.</p>
+    </div>
   </div>
+  <script>
+    (function(){
+      if(!/[?&]joined=1/.test(location.search)) return;
+      if(window.top!==window.self){ try{ window.top.location.href=location.href; return; }catch(e){} }
+      var box=document.getElementById('signup');
+      box.classList.add('joined');
+      box.scrollIntoView({block:'center'});
+    })();
+  </script>
 
   <section>
     <h2>Create content: writing, voice, slides and design</h2>
