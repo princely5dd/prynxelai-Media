@@ -47,6 +47,16 @@
   .signup .done{display:none}
   .signup.joined .done{display:block}
   .signup.joined .ask{display:none}
+  .tool p.fact{font-size:14px;margin-top:8px;line-height:1.5}
+  .tool p.fact + p.fact{margin-top:4px}
+  .fact b{color:var(--text);font-weight:600}
+  .pay{margin:28px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 22px}
+  .pay h2{font-size:clamp(21px,5vw,26px);margin:8px 0 10px}
+  .pay p{margin:0 0 12px;color:var(--muted);font-size:16px}
+  .pay ul{margin:0 0 12px;padding-left:20px;color:var(--muted);font-size:16px}
+  .pay li{margin-bottom:8px}
+  .pay b{color:var(--text);font-weight:600}
+  .pay .small{font-size:14px;color:var(--slate);margin:0}
   footer{border-top:1px solid #22223A;padding:22px 0 40px;font-size:14px;color:var(--slate);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
   footer a{color:var(--muted);text-decoration:none}
   footer a:hover{color:var(--cyan)}
@@ -93,55 +103,68 @@
     })();
   </script>
 
+  <div class="pay" id="pay">
+    <div class="eyebrow">Read this first</div>
+    <h2>How to pay from Ghana or Nigeria</h2>
+    <p>Most of these tools charge a Visa or Mastercard in dollars. I didn't find MTN MoMo or other mobile money listed as a way to pay for any of the foreign ones.</p>
+    <ul>
+      <li><b>Nigeria:</b> many banks let naira cards pay foreign sites again. Each bank sets its own limit, so check yours.</li>
+      <li><b>Ghana:</b> some bank cards work and some get declined. Ask your bank to confirm yours is open for online payments abroad.</li>
+      <li><b>Card declined?</b> A virtual dollar card that you top up with local money can work, but a few tools don't support prepaid cards.</li>
+      <li><b>Pay for one month first.</b> Go yearly only when you know your card works and you use the tool.</li>
+    </ul>
+    <p class="small">Checked on 18 December 2026. Prices change, and tax may be added at checkout.</p>
+  </div>
+
   <section>
     <h2>Create content: writing, voice, slides and design</h2>
     <div class="tools">
-      <a class="tool" href="https://chatgpt.com" target="_blank" rel="noopener"><div><h3>ChatGPT</h3><p>Scripts, captions, ideas and quick research</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://claude.ai" target="_blank" rel="noopener"><div><h3>Claude</h3><p>Writing, analysis, and building files, pages and automations</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://www.perplexity.ai" target="_blank" rel="noopener"><div><h3>Perplexity</h3><p>Research faster with answers that cite their sources</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://try.elevenlabs.io/vvcq51v8azi6" target="_blank" rel="sponsored noopener"><div><h3>ElevenLabs</h3><p>Natural AI voiceovers in many languages</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://try.gamma.app/ps95mzcl206o" target="_blank" rel="sponsored noopener"><div><h3>Gamma</h3><p>Slide decks, documents and simple websites from one prompt</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://www.canva.com" target="_blank" rel="noopener"><div><h3>Canva</h3><p>Thumbnails, posts and graphics, with AI design tools</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://chatgpt.com" target="_blank" rel="noopener"><div><h3>ChatGPT</h3><p>Scripts, captions, ideas and quick research</p><p class="fact"><b>Free plan:</b> Enough to start, but usage is limited.</p><p class="fact"><b>Paying:</b> Takes credit and debit cards. Nigeria gets naira prices, with the Go plan at about ₦7,000 a month. Cedis aren't on its list.</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://claude.ai" target="_blank" rel="noopener"><div><h3>Claude</h3><p>Writing, analysis, and building files, pages and automations</p><p class="fact"><b>Free plan:</b> Enough for everyday writing and questions. There's a usage limit every 5 hours and every week.</p><p class="fact"><b>Paying:</b> Pro is $20 a month. Takes credit, debit and prepaid cards, so a virtual dollar card should work.</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://www.perplexity.ai" target="_blank" rel="noopener"><div><h3>Perplexity</h3><p>Research faster with answers that cite their sources</p><p class="fact"><b>Free plan:</b> Enough for quick searches. You get 3 Pro Searches a day and 1 deep research a month.</p><p class="fact"><b>Paying:</b> Pro is $20 a month. Takes Visa, Mastercard, Google Pay, Apple Pay and PayPal.</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://try.elevenlabs.io/vvcq51v8azi6" target="_blank" rel="sponsored noopener"><div><h3>ElevenLabs</h3><p>Natural AI voiceovers in many languages</p><p class="fact"><b>Free plan:</b> Only for testing. About 10 minutes of voice a month, and you can't use it commercially.</p><p class="fact"><b>Paying:</b> Starter is $6 a month and allows commercial use. Takes cards, Google Pay and Apple Pay. Prepaid cards aren't officially supported, so a virtual dollar card may fail.</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://try.gamma.app/ps95mzcl206o" target="_blank" rel="sponsored noopener"><div><h3>Gamma</h3><p>Slide decks, documents and simple websites from one prompt</p><p class="fact"><b>Free plan:</b> Enough to try it. You get 400 credits at signup, up to 10 slides per prompt, with Gamma branding on your work.</p><p class="fact"><b>Paying:</b> Plus is $9 a month if you pay for the year. Takes Visa and Mastercard.</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://www.canva.com" target="_blank" rel="noopener"><div><h3>Canva</h3><p>Thumbnails, posts and graphics, with AI design tools</p><p class="fact"><b>Free plan:</b> Enough for most people. Over 1.6 million templates and 5GB of storage.</p><p class="fact"><b>Paying:</b> Pro is GH₵150 a month in Ghana. Nigeria gets naira prices. Takes Visa, Mastercard and PayPal, and Nigeria can use bank transfer for daily and weekly plans.</p></div><span class="cost">Free plan</span></a>
     </div>
   </section>
 
   <section>
     <h2>Make and edit videos</h2>
     <div class="tools">
-      <a class="tool" href="https://www.capcut.com" target="_blank" rel="noopener"><div><h3>CapCut</h3><p>Edit short videos with auto-captions, effects and templates</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://opus.pro/?via=chukwuebuka" target="_blank" rel="sponsored noopener"><div><h3>OpusClip</h3><p>Cut one long video into many short clips automatically</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://submagic.co/?via=chukwuebuka-2e5b25" target="_blank" rel="sponsored noopener"><div><h3>Submagic</h3><p>Add bold captions, zooms and B-roll to Shorts and Reels</p></div><span class="cost">Free trial</span></a>
-      <a class="tool" href="https://www.heygen.com" target="_blank" rel="noopener"><div><h3>HeyGen</h3><p>AI avatar videos, and translating your videos into other languages</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://klingai.com" target="_blank" rel="noopener"><div><h3>Kling AI</h3><p>Create high-quality videos from simple text prompts</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://runway.com" target="_blank" rel="noopener"><div><h3>Runway</h3><p>Generate and edit AI videos, images and other media in one place</p></div><span class="cost">Free plan (limited)</span></a>
-      <a class="tool" href="https://higgsfield.ai?fpr=chukwuebuka-e55c6b" target="_blank" rel="sponsored noopener"><div><h3>Higgsfield</h3><p>Cinematic AI videos and realistic talking avatars</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://www.capcut.com" target="_blank" rel="noopener"><div><h3>CapCut</h3><p>Edit short videos with auto-captions, effects and templates</p><p class="fact"><b>Free plan:</b> Enough for simple edits. Premium templates and some AI tools need a paid plan.</p><p class="fact"><b>Paying:</b> The price depends on your country and can show in naira. Check which cards it takes at checkout.</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://opus.pro/?via=chukwuebuka" target="_blank" rel="sponsored noopener"><div><h3>OpusClip</h3><p>Cut one long video into many short clips automatically</p><p class="fact"><b>Free plan:</b> Only for testing. 60 credits a month, with a watermark, no editing, and 3 days to download your clips.</p><p class="fact"><b>Paying:</b> Starter is $15 a month and removes the watermark. Takes cards.</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://submagic.co/?via=chukwuebuka-2e5b25" target="_blank" rel="sponsored noopener"><div><h3>Submagic</h3><p>Add bold captions, zooms and B-roll to Shorts and Reels</p><p class="fact"><b>Free plan:</b> No free plan, but you can try it without a card.</p><p class="fact"><b>Paying:</b> Starter is $19 a month, or $12 a month if you pay for the year. Check which cards it takes at checkout.</p></div><span class="cost">Free trial</span></a>
+      <a class="tool" href="https://www.heygen.com" target="_blank" rel="noopener"><div><h3>HeyGen</h3><p>AI avatar videos, and translating your videos into other languages</p><p class="fact"><b>Free plan:</b> Only for testing. 3 videos a month, up to 1 minute each, with a watermark.</p><p class="fact"><b>Paying:</b> Creator is $29 a month. Takes credit and debit cards. PayPal works in some countries only.</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://klingai.com" target="_blank" rel="noopener"><div><h3>Kling AI</h3><p>Create high-quality videos from simple text prompts</p><p class="fact"><b>Free plan:</b> Only for testing. You get some free credits, but videos carry a watermark.</p><p class="fact"><b>Paying:</b> Standard is about $9 a month and removes the watermark. Check which cards it takes at checkout.</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://runway.com" target="_blank" rel="noopener"><div><h3>Runway</h3><p>Generate and edit AI videos, images and other media in one place</p><p class="fact"><b>Free plan:</b> Only for a quick test. You get 125 credits, one time.</p><p class="fact"><b>Paying:</b> Standard is $15 a month, or $12 a month if you pay for the year. Takes credit and debit cards.</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://higgsfield.ai?fpr=chukwuebuka-e55c6b" target="_blank" rel="sponsored noopener"><div><h3>Higgsfield</h3><p>Cinematic AI videos and realistic talking avatars</p><p class="fact"><b>Free plan:</b> Only for a quick look. Free use is very limited.</p><p class="fact"><b>Paying:</b> The lowest prices are for a full year paid upfront, and sales change often. Takes Visa and Mastercard, not PayPal.</p></div><span class="cost">Free plan (limited)</span></a>
     </div>
   </section>
 
   <section>
     <h2>Automate replies and busywork</h2>
     <div class="tools">
-      <a class="tool" href="https://manychat.partnerlinks.io/5u703u6cjsdh" target="_blank" rel="sponsored noopener"><div><h3>ManyChat</h3><p>Auto-reply to Instagram, Facebook and WhatsApp messages, and collect leads</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://zapier.com" target="_blank" rel="noopener"><div><h3>Zapier</h3><p>Connect your apps so repeat tasks happen by themselves</p></div><span class="cost">Free plan</span></a>
-      <a class="tool" href="https://n8n.io" target="_blank" rel="noopener"><div><h3>n8n</h3><p>Build AI agents and workflows</p></div><span class="cost">Free to self-host</span></a>
-      <a class="tool" href="https://www.gohighlevel.com/?fp_ref=princely30" target="_blank" rel="sponsored noopener"><div><h3>HighLevel</h3><p>Manage leads, automate follow-ups and keep customer chats organised</p></div><span class="cost">14-day free trial</span></a>
-      <a class="tool" href="https://www.notion.com" target="_blank" rel="noopener"><div><h3>Notion</h3><p>Notes, plans and projects in one place, with AI summaries</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://manychat.partnerlinks.io/5u703u6cjsdh" target="_blank" rel="sponsored noopener"><div><h3>ManyChat</h3><p>Auto-reply to Instagram, Facebook and WhatsApp messages, and collect leads</p><p class="fact"><b>Free plan:</b> Only for testing. It covers 25 people a month.</p><p class="fact"><b>Paying:</b> Essential is $17 a month for 250 people. Takes Visa and Mastercard.</p></div><span class="cost">Free plan (limited)</span></a>
+      <a class="tool" href="https://zapier.com" target="_blank" rel="noopener"><div><h3>Zapier</h3><p>Connect your apps so repeat tasks happen by themselves</p><p class="fact"><b>Free plan:</b> Enough for small jobs. 100 tasks a month, with two-step automations only.</p><p class="fact"><b>Paying:</b> From $19.99 a month if you pay for the year. Check which cards it takes at checkout.</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://n8n.io" target="_blank" rel="noopener"><div><h3>n8n</h3><p>Build AI agents and workflows</p><p class="fact"><b>Free plan:</b> Free if you run it on your own computer or server. The version n8n hosts for you only has a free trial.</p><p class="fact"><b>Paying:</b> Hosted plans start at $20 a month if you pay for the year. Check which cards it takes at checkout.</p></div><span class="cost">Free to self-host</span></a>
+      <a class="tool" href="https://www.gohighlevel.com/?fp_ref=princely30" target="_blank" rel="sponsored noopener"><div><h3>HighLevel</h3><p>Manage leads, automate follow-ups and keep customer chats organised</p><p class="fact"><b>Free plan:</b> No free plan. The 14-day trial starts charging by itself if you don't cancel.</p><p class="fact"><b>Paying:</b> From $97 a month, with texts, emails and AI charged on top. Best once you have paying clients. Check which cards it takes at checkout.</p></div><span class="cost">14-day free trial</span></a>
+      <a class="tool" href="https://www.notion.com" target="_blank" rel="noopener"><div><h3>Notion</h3><p>Notes, plans and projects in one place, with AI summaries</p><p class="fact"><b>Free plan:</b> Enough for one person. Uploads are limited to 5MB each, and the AI is only a trial.</p><p class="fact"><b>Paying:</b> Plus is from $10 a month per person. Takes major credit and debit cards.</p></div><span class="cost">Free plan</span></a>
     </div>
   </section>
 
   <section>
     <h2>Build a website, funnel or newsletter</h2>
     <div class="tools">
-      <a class="tool" href="https://www.hostinger.com" target="_blank" rel="noopener"><div><h3>Hostinger</h3><p>Website hosting, domains and an AI website builder</p></div><span class="cost">Low-cost plans</span></a>
-      <a class="tool" href="https://systeme.io/?sa=sa028882347318986264b84bba9de792e85b33c386" target="_blank" rel="sponsored noopener"><div><h3>Systeme.io</h3><p>Sales funnels, online courses and email marketing in one place</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://www.hostinger.com" target="_blank" rel="noopener"><div><h3>Hostinger</h3><p>Website hosting, domains and an AI website builder</p><p class="fact"><b>Free plan:</b> No free plan, but there's a 30-day money-back guarantee.</p><p class="fact"><b>Paying:</b> Nigeria gets naira prices. Takes Visa and Mastercard.</p></div><span class="cost">Low-cost plans</span></a>
+      <a class="tool" href="https://systeme.io/?sa=sa028882347318986264b84bba9de792e85b33c386" target="_blank" rel="sponsored noopener"><div><h3>Systeme.io</h3><p>Sales funnels, online courses and email marketing in one place</p><p class="fact"><b>Free plan:</b> Enough for most beginners. 2,000 contacts, 3 funnels and unlimited emails, with no card needed.</p><p class="fact"><b>Paying:</b> Startup is $17 a month. Takes credit and debit cards, or PayPal.</p></div><span class="cost">Free plan</span></a>
     </div>
   </section>
 
   <section>
     <h2>Sell and get paid from anywhere</h2>
     <div class="tools">
-      <a class="tool" href="https://selar.co" target="_blank" rel="noopener"><div><h3>Selar</h3><p>Sell ebooks, courses and templates, built for African creators, with mobile money checkout</p></div><span class="cost">Fee per sale</span></a>
-      <a class="tool" href="https://systeme.io/?sa=sa028882347318986264b84bba9de792e85b33c386" target="_blank" rel="sponsored noopener"><div><h3>Systeme.io</h3><p>Sell courses and digital products worldwide</p></div><span class="cost">Free plan</span></a>
+      <a class="tool" href="https://selar.co" target="_blank" rel="noopener"><div><h3>Selar</h3><p>Sell ebooks, courses and templates, built for African creators, with mobile money checkout</p><p class="fact"><b>Free plan:</b> Free to start. You pay a fee on each sale, for example 4% + ₦50 on naira sales.</p><p class="fact"><b>Getting paid:</b> Your money goes to your bank account or mobile money wallet.</p></div><span class="cost">Fee per sale</span></a>
+      <a class="tool" href="https://systeme.io/?sa=sa028882347318986264b84bba9de792e85b33c386" target="_blank" rel="sponsored noopener"><div><h3>Systeme.io</h3><p>Sell courses and digital products worldwide</p><p class="fact"><b>Free plan:</b> 1 course, up to 500 students and no platform fee. Free accounts can sell up to $10,000 in total.</p><p class="fact"><b>Getting paid:</b> Connects to Flutterwave, Stripe and PayPal.</p></div><span class="cost">Free plan</span></a>
     </div>
   </section>
 
