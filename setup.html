@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI setup for your business by Prynxel AI</title>
-<meta name="description" content="Prynxel AI sets up simple AI tools for small businesses in Africa and around the world: customer replies, content systems, websites and automations.">
+<meta name="description" content="Prynxel AI sets up simple AI tools for small businesses in Africa and around the world: customer replies, short videos, websites and automations. Prices start from $50.">
 <meta property="og:title" content="AI setup for your business by Prynxel AI">
 <meta property="og:description" content="Let AI answer your customers, make your content and do the busywork. Done online, wherever you are.">
 <meta property="og:type" content="website">
@@ -43,11 +43,15 @@
   .step .n{font-family:Poppins,sans-serif;font-weight:700;font-size:15px;color:var(--lime)}
   .step h3{font-size:20px;line-height:1.3}
   .step p{margin:0;font-size:16px;color:var(--muted)}
-  .split{display:flex;flex-wrap:wrap;gap:40px}
-  .split > div{flex:1 1 380px}
+  section.split{flex-direction:row;flex-wrap:wrap;gap:40px}
+  .split > div{flex:1 1 380px;min-width:0}
+  .work{flex:1 1 320px}
+  .work a{font-weight:600;text-decoration:none}
+  .from{font-family:Poppins,sans-serif;font-weight:600;font-size:20px;margin:0;color:var(--text)}
+  .hero p.from{font-size:20px;color:var(--text)}
   .chips{display:flex;flex-wrap:wrap;gap:12px;align-content:flex-start}
   .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:16px;font-weight:500}
-  .faq{flex:2 1 560px;display:flex;flex-direction:column;gap:24px}
+  .split > .faq{flex:2 1 560px;display:flex;flex-direction:column;gap:24px}
   .faq div{padding-bottom:22px;border-bottom:1px solid #22223A}
   .faq h3{font-size:19px;line-height:1.35;margin-bottom:8px}
   .faq p{margin:0;font-size:16px;color:var(--muted)}
@@ -75,7 +79,11 @@
       <a class="btn" data-umami-event="Offer: Instagram button" href="https://www.instagram.com/prynxelai" target="_blank" rel="noopener">DM “AI” on Instagram</a>
       <a class="ghost" data-umami-event="Offer: TikTok button" href="https://www.tiktok.com/@prynxelai" target="_blank" rel="noopener">Message on TikTok</a>
     </div>
-    <p class="small-note">Every setup gets a fixed quote after a short free chat, before any work starts.</p>
+    <div class="row">
+      <p class="from">Prices start from $50.</p>
+      <a class="ghost" style="font-size:15px;padding:11px 20px" data-umami-event="Offer: See prices" href="prices.html">See prices</a>
+    </div>
+    <p class="small-note">You get a fixed quote after a short free chat, before any work starts.</p>
   </section>
 
   <section class="block">
@@ -87,14 +95,14 @@
       <div class="card">
         <div class="icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
         <h3>AI customer replies</h3>
-        <p>Answer Instagram, Facebook and WhatsApp messages automatically, day and night, and collect leads while you sleep.</p>
+        <p>Answer Instagram and Facebook messages automatically, day and night, and collect leads while you sleep. WhatsApp can be added.</p>
         <p class="tools">Built with ManyChat</p>
       </div>
       <div class="card">
         <div class="icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z M1 5h15v14H1z"/></svg></div>
-        <h3>AI content system</h3>
-        <p>Turn one recording into a week of captioned Shorts and Reels in your brand colours.</p>
-        <p class="tools">Built with CapCut, OpusClip and Claude</p>
+        <h3>Short videos from one recording</h3>
+        <p>Send me one recording. I edit it into 5 short videos for you, with captions, in your brand colours.</p>
+        <p class="tools">Edited with CapCut, OpusClip and Claude</p>
       </div>
       <div class="card">
         <div class="icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20 M2 12h20 M12 2a15 15 0 0 1 0 20 M12 2a15 15 0 0 0 0 20"/></svg></div>
@@ -107,6 +115,20 @@
         <h3>Workflow automations</h3>
         <p>Forms that fill your spreadsheet, follow-up emails that send themselves, reminders and invoices.</p>
         <p class="tools">Built with Zapier and n8n</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div>
+      <h2>See my own setup</h2>
+      <p class="sub">I built this for my own brand first.</p>
+    </div>
+    <div class="grid">
+      <div class="card work">
+        <h3>A website that collects emails</h3>
+        <p>My free AI tools page has an email signup box that saves every new signup to a list by itself.</p>
+        <p><a data-umami-event="Offer: See tools page" href="./">See the page</a></p>
       </div>
     </div>
   </section>
@@ -141,8 +163,9 @@
     <div class="faq">
       <div><h3>Do I need any tech skills?</h3><p>No. I set everything up, and you get a short video showing how to use it.</p></div>
       <div><h3>Do you work with businesses in my country?</h3><p>Yes. Everything is done online, so I work with businesses anywhere in Africa and around the world.</p></div>
-      <div><h3>How much does it cost?</h3><p>It depends on the task. You get a fixed quote after a short free chat, before any work starts.</p></div>
-      <div><h3>Which tools do you use?</h3><p>Proven tools such as ManyChat, Zapier, CapCut and Systeme.io, picked to fit your budget, with free plans where possible.</p></div>
+      <div><h3>How much does it cost?</h3><p>Prices start from $50 for one automation. <a data-umami-event="Offer: See prices" href="prices.html">See the full price list</a>. You get a fixed quote before any work starts.</p></div>
+      <div><h3>Which tools do you use?</h3><p>Proven tools such as ManyChat, Zapier, CapCut and Systeme.io, picked to fit your budget.</p></div>
+      <div><h3>Do I pay for the apps too?</h3><p>Sometimes. Some apps have a free plan, but a busy business often needs a paid one. For example, WhatsApp replies need a paid ManyChat plan. You pay the app directly, on your own account, and I tell you the cost before you pay me.</p></div>
     </div>
   </section>
 
@@ -151,6 +174,7 @@
     <p>Send “AI” and the one task you'd love to stop doing. I'll reply with what's possible and a fixed quote.</p>
     <div class="row">
       <a class="btn" data-umami-event="Offer: Instagram button" href="https://www.instagram.com/prynxelai" target="_blank" rel="noopener">DM “AI” on Instagram</a>
+      <a class="link" data-umami-event="Offer: See prices" href="prices.html">See prices</a>
       <a class="link" href="./">Get my free AI tools list</a>
     </div>
   </section>
